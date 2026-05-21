@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智为AI - 中小企业数字员工平台 | 7天部署一个数字员工</title>
+    <meta
+      name="description"
+      content="智为AI 帮助中小企业7天部署数字员工，接管订单处理、销售跟进、客户接待、安全巡检等重复岗位工作。30-70%替代重复劳动，7x24h在线执行。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.addEventListener('error', (e) => {
+        console.error('Global error:', e.error);
+      });
+      window.addEventListener('unhandledrejection', (e) => {
+        console.error('Unhandled rejection:', e.reason);
+      });
+    </script>
+    <script type="module" src="/src/App.jsx"></script>
+  </body>
+</html>

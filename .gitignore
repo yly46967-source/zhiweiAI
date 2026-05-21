@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+prototype/node_modules/
+
+# Build output
+dist/
+prototype/dist/
+.next/
+prototype/.next/
+prototype/.vercel/
+*.tsbuildinfo
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Runtime data
+.leads/
+prototype/.leads/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local working artifacts
+agent-smb-sprint/
+prototype-next-rebuild-backup-source-*/
+tools/
+zhiwei-ai-page-audit.html

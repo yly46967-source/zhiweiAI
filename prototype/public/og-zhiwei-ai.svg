@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8fbff"/>
+  <circle cx="935" cy="150" r="210" fill="#dbeafe"/>
+  <rect x="80" y="78" width="1040" height="474" rx="32" fill="#ffffff" stroke="#bfdbfe"/>
+  <rect x="128" y="126" width="72" height="72" rx="18" fill="#2563eb"/>
+  <text x="146" y="177" font-family="Microsoft YaHei, Arial" font-size="42" font-weight="900" fill="#fff">智</text>
+  <text x="128" y="284" font-family="Microsoft YaHei, Arial" font-size="96" font-weight="900" fill="#111d2a">智为AI</text>
+  <text x="128" y="364" font-family="Microsoft YaHei, Arial" font-size="46" font-weight="800" fill="#123b8f">服务于中小企业的数字员工</text>
+  <text x="128" y="440" font-family="Microsoft YaHei, Arial" font-size="28" fill="#536276">7-15 天完成一个岗位试点，接管订单、销售、客服与售后重复流程</text>
+</svg>
